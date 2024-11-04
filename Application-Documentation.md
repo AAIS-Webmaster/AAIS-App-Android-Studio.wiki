@@ -96,6 +96,7 @@ Android Studio Code - All the code is located within the Sign_in_Page in Android
 
 
 
+![Documentation](https://github.com/user-attachments/assets/e8ad3841-f294-4bd5-b6e5-91963365305c)
 
 
 
