@@ -1,4 +1,4 @@
-Integrating Firebase Database
+1. Integrating Firebase Database
 Steps to Integration Firebase Database in Android Studio:
 1.	Create a Firebase Project:
 •	Go to the [Firebase Console](https://firebase.google.com/).
